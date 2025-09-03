@@ -1,0 +1,36 @@
+body{
+    background-color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+}
+.hero-section{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.hero-text h1{
+    font-weight: 700;
+}
+.hero-text p{
+    color: #9A9EA5;
+}
+.btn-custom{
+    background-color: #76e6fe;
+    border : none;
+    color : #000;
+    font-weight: 500;
+    padding: 10px 25px;
+    border-radius: 25px;
+}
+.site-logo{
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+.logo-bar{
+    width: 5px;
+    height: 20px;
+    margin-right: 5px;
+}
+.image-side img{
+    max-width: 100%;
+}
